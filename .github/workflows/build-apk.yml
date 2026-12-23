@@ -1,4 +1,4 @@
-name: Build SatLive APK
+name: Build SatMASveiwer APK
 
 on:
   push:
